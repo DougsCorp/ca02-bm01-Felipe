@@ -1,0 +1,21 @@
+{
+    "ca_id":  "ca02",
+    "bm_id":  "bm01",
+    "operator":  "Felipe",
+    "product":  "CogniClear",
+    "domain":  "uteishub.com",
+    "subdomain":  "wth",
+    "full_url":  "https://wth.uteishub.com",
+    "github_repo":  "DougsCorp/ca02-bm01-Felipe",
+    "ga_measurement_id":  "G-PTY57M66PW",
+    "status":  "deployed",
+    "pages":  [
+                  {
+                      "path":  "/vsl1/",
+                      "template":  "Presell-ps-CogniClear-v1",
+                      "type":  "ps"
+                  }
+              ],
+    "notes":  "Subdominio wth em uteishub.com; Presell v1 espelho tlx em /vsl1/",
+    "last_deployed_at":  "2026-12-10T01:12:55Z"
+}
